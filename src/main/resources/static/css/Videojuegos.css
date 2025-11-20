@@ -1,0 +1,11 @@
+/* Estilos básicos para el listado de videojuegos */
+.vj-destacados .card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+.vj-destacados .card-title {
+  font-weight: 600;
+}
+.vj-destacados .card-text {
+  color: #555;
+}
